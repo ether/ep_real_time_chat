@@ -1,7 +1,7 @@
 {
   "name": "ep_real_time_chat",
   "description": "Real time chat updates",
-  "version": "11.0.41",
+  "version": "11.0.42",
   "author": "johnyma22 (John McLear) <john@mclear.co.uk>",
   "repository": {
     "type": "git",
